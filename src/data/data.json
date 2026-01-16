@@ -1,0 +1,184 @@
+{
+  "Header": {
+    "title": "Welcome To Our MSM Studio!",
+    "paragraph": "MSM STUDIO :- Maa Sidha Mangala Studio. We are here to provide best services to our customers. We are specialized in Photography, Videography, Graphic Designing."
+  },
+  "About": {
+    "paragraph": "Looking for a professional and trusted photo studio in Bhubaneswar,Puri,Cuttack? Look no further! At MSM Studio, we offer premium photography services that capture the essence of your special moments, whether it’s a wedding, engagement, or any important event. Our Cuttack-based studio is known for delivering high-quality images with a creative touch.",
+    "Why": [
+      "Wedding Photography",
+      "Pre-Wedding Shoots",
+      "Event Photography",
+      "Portrait Photography"
+    ],
+    "Why2": [
+      "Candid Photography",
+      "Video & Cinematography",
+      "Editing & Retouching",
+      "Album Designing"
+    ]
+  },
+  "Gallery": [
+    {
+      "title": "Shruti X Abhishek Wedding",
+      "largeImage": "img/portfolio/wed 1 large.jpg",
+      "smallImage": "img/portfolio/wed 1 large.jpg"
+    },
+    {
+      "title": "Pragyan X Dibya Reception",
+      "largeImage": "img/portfolio/wed3.webp",
+      "smallImage": "img/portfolio/wed3.webp"
+    },
+    {
+      "title": "Himanshu X Anusmita Reception",
+      "largeImage": "img/poimgrtfolio/wed4.webp",
+      "smallImage": "img/portfolio/wed4.webp"
+    },
+    {
+      "title": "Itishree X Subham Pre-Wedding",
+      "largeImage": "img/portfolio/wed6.jpg",
+      "smallImage": "img/portfolio/wed6.jpg"
+    },
+    {
+      "title": "Sushree X Rakesh Pre-Wedding",
+      "largeImage": "img/portfolio/wed5.avif",
+      "smallImage": "img/portfolio/wed5.avif"
+    },
+    {
+      "title": "Rahul X Swati Engagement",
+      "largeImage": "img/portfolio/wed7.avif",
+      "smallImage": "img/portfolio/wed7.avif"
+    },
+    {
+      "title": "Anusmita X shivam Engagement",
+      "largeImage": "img/portfolio/wed8.avif",
+      "smallImage": "img/portfolio/wed8.avif"
+    },
+    {
+      "title": "Tanushree Haldi Ceremony",
+      "largeImage": "img/portfolio/5L8A9150.webp",
+      "smallImage": "img/portfolio/5L8A9150.webp"
+    },
+    {
+      "title": "Ankita Wedding Ceremony",
+      "largeImage": "img/portfolio/wed10.jpg",
+      "smallImage": "img/portfolio/wed10.jpg"
+    }
+  ],
+  "Services": [
+    {
+      "icon": "fa fa-camera",
+      "name": "Wedding Photography",
+      "text": "we capture the beautiful moments of your special day with our expert wedding photography services. Our team of skilled photographers is dedicated to preserving your memories in stunning detail."
+    },
+    {
+      "icon": "fa fa-video-camera",
+      "name": "Pre-Wedding Shoots",
+      "text": "Capture the excitement of your pre-wedding moments with our expert pre-wedding photography services. We specialize in creating stunning visuals that reflect your unique love story."
+    },
+    {
+      "icon": "fa fa-flash",
+      "name": "Event Photography",
+      "text": "Capture the excitement of your special events with our expert event photography services. We specialize in creating stunning visuals that reflect your unique moments."
+    },
+    {
+      "icon": "fa fa-image",
+      "name": "Portrait Photography",
+      "text": "We specialize in capturing the essence of your personality through our expert portrait photography services."
+    },
+    {
+      "icon": "fa fa-desktop",
+      "name": "Photo & Video Editing",
+      "text": "We provide professional photo and video editing services to enhance your memories."
+    },
+    {
+      "icon": "fa fa-book",
+      "name": "Album Designing",
+      "text": "We provide professional album designing services for all your special moments."
+    }
+  ],
+  "Testimonials": [
+    {
+      "img": "img/testimonials/Arpita.png",
+      "text": "They are just awesome. They have done a great job at my wedding.The album is like showstopper and the video was unexpectedly good.♥️.\"",
+      "name": "Arpita Bharti"
+    },
+    {
+      "img": "img/testimonials/Ayesha samal.png",
+      "text": "\"Every emotion, every smile, every tear of joy – you captured it all with such beauty and grace. The photos and videos are not just memories.\"",
+      "name": "Ayesha Samal"
+    },
+    {
+      "img": "img/testimonials/Piush-Ray.png",
+      "text": "\"From the bottom of our hearts, thank you to the incredible Wed_shoot team for transforming our special day into something truly heavenly.\"",
+      "name": "Piush Ray"
+    },
+    {
+      "img": "img/testimonials/Priya-sharma.png",
+      "text": "\" Loved the work by the Wedshoot team. Thanks for capturing our wedding so beautifully. From candid, aesthetic pictures and videos.\"",
+      "name": "Priya Sharma"
+    },
+    {
+      "img": "img/testimonials/Spandankumar-Das.png",
+      "text": "\"It was a great experience to have wedshoot team with us for all events♥️professional teamspirit made all our events even more cherishworthy ♥️.\"",
+      "name": "Spandan Kumar Das"
+    },
+    {
+      "img": "img/testimonials/subhashree-priyadarshini.png",
+      "text": "\"amazing job capturing moments in my wedding. The whole experience was easy and good as they understood our requirements & expectations.\"",
+      "name": "Subhashree Priyadarshini"
+    }
+  ],
+  "Team": [
+    {
+      "img": "img/team/ramesh.jpg",
+      "name": "Ramesh.Ch.Mohanty",
+      "job": "Director/Photographer"
+    },
+    {
+      "img": "img/team/papu.jpg",
+      "name": "Papu",
+      "job": "Senior Designer"
+    },
+    {
+      "img": "img/team/surya.jpg",
+      "name": "Surya",
+      "job": "Social Media Manager"
+    },
+    {
+      "img": "img/team/indrajit.jpg",
+      "name": "Indrajeet Mohanty",
+      "job": "Videographer"
+    }
+  ],
+  "Contact": {
+    "address": "Karanga,Niali, Cuttack, Odisha, India",
+    "phone": "+91 9090249471",
+    "email": "surjyapratap2002@gmail.com",
+    "facebook": "fb.com",
+    "twitter": "instagram.com",
+    "youtube": "youtube.com"
+  },
+  "Features": [
+    {
+      "icon": "fa fa-camera",
+      "title": "Photography",
+          "text": "We provide professional photography services for all your special moments."
+    },
+    {
+      "icon": "fa fa-desktop",
+      "title": "Editing",
+      "text": "We provide professional editing services for all."
+    },
+    {
+      "icon": "fa fa-edit",
+      "title": "Pre-Wedding Shoot",
+      "text": "We provide professional pre-wedding shoot services for all your special moments."
+    },
+    {
+      "icon": "fa fa-magic",
+      "title": "Album Designing",
+      "text": "We provide professional album designing services for all your special moments create by us."
+    }
+  ]
+}
